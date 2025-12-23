@@ -1,0 +1,44 @@
+name: talevia_game
+description: A smart healthy habits game for children.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 1. إدارة الحالة (State Management)
+  provider: ^6.1.2
+
+  # 2. التخزين المحلي (Database)
+  shared_preferences: ^2.2.2
+
+  # 3. الرسوم المتحركة (UI/UX)
+  lottie: ^3.1.0
+
+  # 4. الصوتيات (Audio)
+  audioplayers: ^6.0.0
+
+  # أيقونات إضافية (اختياري)
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # تعريف الأصول (Assets)
+  assets:
+    # ملفات الأنيميشن (تأكد من وضع ملفات json هنا)
+    - assets/lottie/
+
+    # ملفات الصوت (تأكد من وضع ملفات mp3/wav هنا)
+    - assets/sounds/boy/
+    - assets/sounds/girl/
